@@ -5,6 +5,16 @@ const { execFile, spawn } = require("child_process");
 const { getInventoryBrands, getRotationBrands, slugify } = require("./scrapers/brand-utils");
 
 const app = express();
+// --- Startup credential check: warn if env vars are missing ---
+const REQUIRED_ENV = {
+  "Gmail drafts (WTB)": ["GMAIL_CLIENT_ID","GMAIL_CLIENT_SECRET","GMAIL_REFRESH_TOKEN"],
+  "Claude features": ["ANTHROPIC_API_KEY"],
+  "eBay scraper": ["EBAY_CLIENT_ID","EBAY_CLIENT_SECRET"],
+};
+for (const [feature, vars] of Object.entries(REQUIRED_ENV)) {
+  const missing = vars.filter(v => !process.env[v]);
+  if (missing.length) console.warn("[ENV CHECK] " + feature + " will NOT work - missing: " + missing.join(", "));
+}
 const PORT = process.env.PORT || 4173;
 const DATA_DIR = path.join(__dirname, "data");
 
@@ -763,6 +773,7 @@ app.post("/api/wtb/draft", express.json(), async (req, res) => {
 
   } catch(err) {
     console.error("[WTB Draft] Error:", err.message);
+    if (!process.env.GMAIL_REFRESH_TOKEN) err.message = "GMAIL_REFRESH_TOKEN is not set on the server (check /opt/watch-scout/.env)";
     res.status(500).json({ ok: false, error: err.message });
   }
 });
