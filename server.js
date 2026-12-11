@@ -1668,6 +1668,10 @@ app.get("/api/wa/connect", (req, res) => {
   res.json({ ok: true, status: wa.getStatus() });
 });
 
+app.get("/wa-qr", (req, res) => {
+  res.send(`<!DOCTYPE html><html><head><title>WA QR</title><meta name="viewport" content="width=device-width"><style>body{background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0;font-family:sans-serif;}img{width:300px;height:300px;margin-top:16px;}#s{font-size:16px;color:#333;text-align:center;padding:16px;}</style></head><body><div id="s">Connecting...</div><div id="i"></div><script>let last="";async function poll(){try{const d=await fetch("/api/wa/qr").then(r=>r.json());if(d.status==="ready"){document.getElementById("s").textContent="✅ Connected!";return;}if(d.qr&&d.qr!==last){last=d.qr;document.getElementById("s").textContent="Scan in WhatsApp → Linked Devices → Link a Device";document.getElementById("i").innerHTML='<img src="'+d.qr+'">';}}catch(e){}setTimeout(poll,500);}fetch("/api/wa/connect").then(()=>setTimeout(poll,2000));</script></body></html>`);
+});
+
 app.get("/api/wa/qr", async (req, res) => {
   const qr = wa.getQR();
   if (qr) {
@@ -2039,3 +2043,5 @@ app.get("/api/wtb/get-draft-html", (req, res) => {
   const html = fs.existsSync(d.htmlPath) ? fs.readFileSync(d.htmlPath, "utf8") : null;
   res.json({ ok: !!html, to: d.to, subject: d.subject, html, totalMatches: d.totalMatches });
 });
+
+require("./scrapers/wa-autoposter").start({ app: app, port: PORT });
