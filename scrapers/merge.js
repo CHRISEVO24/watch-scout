@@ -57,6 +57,7 @@ const SOURCES = [
   { file: "blw-latest.json",              label: "Birmingham Luxury Watches" },
   { file: "mywatchllc-latest.json",        label: "My Watch LLC" },
   { file: "merwatch-latest.json",           label: "Meridian Timepieces" },
+  { file: "wristlock-latest.json",        label: "Wristlock" },
 ];
 
 function run() {

@@ -102,12 +102,13 @@ function loadAllSources() {
   const crafttailored = loadSafe("crafttailored-latest.json");
   const mywatchllc = loadSafe("mywatchllc-latest.json");
   const merwatch = loadSafe("merwatch-latest.json");
+  const wristlock = loadSafe("wristlock-latest.json");
 
-  const combined = [...watchrecon, ...watchpatrol, ...chrono24, ...bobswatches, ...europeanwatch, ...fbgroups, ...fbmarketplace, ...ebay, ...whatsapp, ...bezel, ...inventoryconnect, ...artimeus, ...swisswatchexpo, ...watchlimit, ...the1916company, ...watchesoff5th, ...affordableswiss, ...exquisitetimepieces, ...ashford, ...luxurybazaar, ...watchaffinity, ...iplaywatch, ...aiswatches, ...elementintime, ...wristaficionado, ...collectors1946, ...grandcaliber, ...crmjewelers, ...providentjewelry, ...topperjewelers, ...materialgood, ...hqmilton, ...analogshift, ...timepiecetrading, ...grayandsons, ...mttimepieces, ...nywatchmarket, ...watchdrop, ...watchesinl, ...brandvillevault, ...watchpilot, ...luxurytime, ...yurwatches, ...vanceluxury, ...feldmar, ...wywatl, ...essentialwatches, ...mtwatches, ...blw, ...crafttailored, ...mywatchllc, ...merwatch].sort(
+  const combined = [...watchrecon, ...watchpatrol, ...chrono24, ...bobswatches, ...europeanwatch, ...fbgroups, ...fbmarketplace, ...ebay, ...whatsapp, ...bezel, ...inventoryconnect, ...artimeus, ...swisswatchexpo, ...watchlimit, ...the1916company, ...watchesoff5th, ...affordableswiss, ...exquisitetimepieces, ...ashford, ...luxurybazaar, ...watchaffinity, ...iplaywatch, ...aiswatches, ...elementintime, ...wristaficionado, ...collectors1946, ...grandcaliber, ...crmjewelers, ...providentjewelry, ...topperjewelers, ...materialgood, ...hqmilton, ...analogshift, ...timepiecetrading, ...grayandsons, ...mttimepieces, ...nywatchmarket, ...watchdrop, ...watchesinl, ...brandvillevault, ...watchpilot, ...luxurytime, ...yurwatches, ...vanceluxury, ...feldmar, ...wywatl, ...essentialwatches, ...mtwatches, ...blw, ...crafttailored, ...mywatchllc, ...merwatch, ...wristlock].sort(
     (a, b) => (a.postedMinutesAgo ?? 99999) - (b.postedMinutesAgo ?? 99999)
   );
 
-  return { combined, watchrecon, watchpatrol, chrono24, bobswatches, europeanwatch, fbgroups, fbmarketplace, ebay, whatsapp, bezel, inventoryconnect, artimeus, swisswatchexpo, watchlimit, the1916company, watchesoff5th, affordableswiss, exquisitetimepieces, ashford, luxurybazaar, watchaffinity, iplaywatch, aiswatches, elementintime, wristaficionado, collectors1946, grandcaliber, crmjewelers, providentjewelry, topperjewelers, materialgood, hqmilton, analogshift, timepiecetrading, grayandsons, mttimepieces, nywatchmarket, watchdrop, watchesinl, brandvillevault, watchpilot, luxurytime, yurwatches, vanceluxury, feldmar, wywatl, essentialwatches, mtwatches, blw, crafttailored, mywatchllc, merwatch };
+  return { combined, watchrecon, watchpatrol, chrono24, bobswatches, europeanwatch, fbgroups, fbmarketplace, ebay, whatsapp, bezel, inventoryconnect, artimeus, swisswatchexpo, watchlimit, the1916company, watchesoff5th, affordableswiss, exquisitetimepieces, ashford, luxurybazaar, watchaffinity, iplaywatch, aiswatches, elementintime, wristaficionado, collectors1946, grandcaliber, crmjewelers, providentjewelry, topperjewelers, materialgood, hqmilton, analogshift, timepiecetrading, grayandsons, mttimepieces, nywatchmarket, watchdrop, watchesinl, brandvillevault, watchpilot, luxurytime, yurwatches, vanceluxury, feldmar, wywatl, essentialwatches, mtwatches, blw, crafttailored, mywatchllc, merwatch, wristlock };
 }
 
 app.get("/api/counts", (req, res) => {
@@ -235,6 +236,7 @@ app.get("/api/run-scout-quick", async (req, res) => {
     { name: 'Feldmar Watch', script: 'feldmar-scraper.js' },
     { name: 'iPlayWatch', script: 'iplaywatch-scraper.js' },
     { name: 'Watch Affinity', script: 'watchaffinity-scraper.js' },
+    { name: 'Wristlock', script: 'wristlock-scraper.js' },
   ];
   quickSteps.push(...shopifyScrapers.map(s => ({ ...s, args: [] })));
 
@@ -337,6 +339,7 @@ app.get("/api/run-scout", async (req, res) => {
   slowSteps.push({ name: "Analog Shift + Timepiece Trading", script: "run-two-dealers.js", args: [] });
   slowSteps.push({ name: "Dealer Auto-Scraper", script: "dealer-auto-scraper.js", args: [] });
   slowSteps.push({ name: "1MT Watches", script: "1mtwatches-scraper.js", args: [] });
+  slowSteps.push({ name: "Wristlock", script: "wristlock-scraper.js", args: [] });
 
   const allSteps = [...fastSteps, ...slowSteps];
   const totalSteps = allSteps.length + 2;

@@ -413,6 +413,7 @@ input,select,button{font-family:var(--sans);}
     <div class="src-row"><span class="src-dot" style="background:#dc2626"></span>WPB Watch Co<b id="c-wpbw">0</b></div>
     <div class="src-row"><span class="src-dot" style="background:#0891b2"></span>My Watch LLC<b id="c-mwll">0</b></div>
     <div class="src-row"><span class="src-dot" style="background:#059669"></span>Meridian Timepieces<b id="c-meri">0</b></div>
+    <div class="src-row"><span class="src-dot" style="background:#ca8a04"></span>Wristlock<b id="c-wrlk">0</b></div>
   </div>
   <div class="total-ring"><div class="n" id="totalN">0</div><div class="l">Live<br>Leads</div></div>
 </div>
@@ -499,6 +500,7 @@ input,select,button{font-family:var(--sans);}
         <div class="chip" data-src="WPB Watch Co">WPB Watch Co</div>
         <div class="chip" data-src="My Watch LLC">My Watch LLC</div>
         <div class="chip" data-src="Meridian Timepieces">Meridian Timepieces</div>
+        <div class="chip" data-src="Wristlock">Wristlock</div>
       </div>
       <div class="fl">Brand</div>
       <select class="fi" id="brandSel" onchange="S.brand=this.value;renderFeed()"><option value="">All brands</option></select>
@@ -609,6 +611,8 @@ input,select,button{font-family:var(--sans);}
       </div>
       <div class="fl">Search</div>
       <input class="fi" id="dealsSearchFi" placeholder="Brand, ref, title, source…" oninput="dealsFilter.q=this.value.toLowerCase().trim();loadDeals()">
+      <div class="fl">Dial Color</div>
+      <select class="fi" id="dealsColorSel" onchange="dealsFilter.color=this.value.toLowerCase().trim();renderDeals()"><option value="">Any color</option></select>
       <div class="fl">Sort</div>
       <div class="sort-row">
         <button class="sb on" data-dsort="score" onclick="dealsSortClick(this)">Score</button>
@@ -763,7 +767,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sea-dweller-50th-anniversary-stainless-steel-black-dial-126600-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.480Z"
+    "matchedAt": "2026-10-10T20:27:13.547Z"
   },
   {
     "id": "match-fbgrp-wtb-nicktlc-60105",
@@ -791,7 +795,35 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sea-dweller-50th-anniversary-stainless-steel-black-dial-126600-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.480Z"
+    "matchedAt": "2026-10-10T20:27:13.547Z"
+  },
+  {
+    "id": "match-fbgrp-wtb-nicktlc-61515",
+    "matchType": "ref",
+    "lead": {
+      "id": "fbgrp-wtb-nicktlc",
+      "source": "FB Group",
+      "sourceDetail": "Moda Watch Club - WTB/ISO",
+      "title": "WTB 126600 2023",
+      "brand": "Rolex",
+      "model": "Sea-Dweller",
+      "nickname": null,
+      "ref": "126600",
+      "buyerName": "Nick Tlc",
+      "url": null
+    },
+    "inventoryItem": {
+      "id": 61515,
+      "store": "WPB Watch Co",
+      "name": "Rolex Sea-Dweller “50th Anniversary” Stainless Steel Black Dial 126600",
+      "brand": "Rolex",
+      "model": "Sea-Dweller",
+      "ref": "126600",
+      "price": 14800,
+      "dialColor": null,
+      "url": "https://wpbwatchco.com/product/rolex-sea-dweller-50th-anniversary-stainless-steel-black-dial-126600-5/"
+    },
+    "matchedAt": "2026-10-10T20:27:13.547Z"
   },
   {
     "id": "match-fbgrp-wtb-dannytiwaini-moda-54555",
@@ -815,11 +847,11 @@ const BUYER_MATCHES = [
       "brand": "Audemars Piguet",
       "model": "Royal Oak",
       "ref": "26331ST.OO.1220ST.02",
-      "price": 43900,
+      "price": 43750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/audemars-piguet-royal-oak-chronograph-stainless-steel-black-dial-26331st-oo-1220st-02/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-dannytiwaini-moda-54900",
@@ -847,7 +879,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/audemars-piguet-royal-oak-chronograph-frosted-limited-edition-70-white-gold-blue-dial-26331bc-gg-1224bc-02/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-dannytiwaini-bay-54555",
@@ -871,11 +903,11 @@ const BUYER_MATCHES = [
       "brand": "Audemars Piguet",
       "model": "Royal Oak",
       "ref": "26331ST.OO.1220ST.02",
-      "price": 43900,
+      "price": 43750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/audemars-piguet-royal-oak-chronograph-stainless-steel-black-dial-26331st-oo-1220st-02/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-dannytiwaini-bay-54900",
@@ -903,7 +935,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/audemars-piguet-royal-oak-chronograph-frosted-limited-edition-70-white-gold-blue-dial-26331bc-gg-1224bc-02/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-sammayfair-58758",
@@ -931,7 +963,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-31-stainless-steel-and-yellow-gold-champagne-diamond-dial-278273/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-sammayfair-60198",
@@ -959,7 +991,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-31-stainless-steel-and-yellow-gold-white-roman-dial-278273/"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-sammayfair-eci-10446886994210",
@@ -987,7 +1019,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Diamond",
       "url": "https://ecijewelers.com/products/rolex-278273-datejust-31-mm-18k-yellow-gold-fluted-bezel-champagne-diamond-dial-oyster-bracelet-box-and-papers-2019"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-sammayfair-eci-10445895270690",
@@ -1015,7 +1047,7 @@ const BUYER_MATCHES = [
       "dialColor": "Silver Diamond",
       "url": "https://ecijewelers.com/products/rolex-278273-datejust-31-mm-18k-yellow-gold-fluted-bezel-silver-diamond-dial-oyster-bracelet-box-2017"
     },
-    "matchedAt": "2026-10-03T19:27:47.481Z"
+    "matchedAt": "2026-10-10T20:27:13.548Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-1-51549",
@@ -1043,7 +1075,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-yellow-gold-meteorite-dial-126518ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-1-55917",
@@ -1067,11 +1099,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126518LN",
-      "price": 54200,
+      "price": 54050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-yellow-gold-black-ceramic-bezel-black-dial-126518ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-2-57413",
@@ -1095,11 +1127,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126508",
-      "price": 71800,
+      "price": 71650,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-yellow-gold-pickachu-dial-126508-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-2-61351",
@@ -1127,7 +1159,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-yellow-gold-champagne-dial-126508/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-3-51549",
@@ -1155,7 +1187,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-yellow-gold-meteorite-dial-126518ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-3-52300",
@@ -1179,11 +1211,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126519LN",
-      "price": 55900,
+      "price": 53450,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-white-gold-stainless-steel-dial-126519ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-3-53358",
@@ -1211,7 +1243,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-rose-gold-meteorite-dial-126515ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.549Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-4-57413",
@@ -1235,11 +1267,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126508",
-      "price": 71800,
+      "price": 71650,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-yellow-gold-pickachu-dial-126508-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-4-61351",
@@ -1267,7 +1299,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-yellow-gold-champagne-dial-126508/"
     },
-    "matchedAt": "2026-10-03T19:27:47.482Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-5-53358",
@@ -1295,7 +1327,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-rose-gold-meteorite-dial-126515ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-5-54479",
@@ -1323,7 +1355,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-chocolate-dial-126515ln-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-5-56757",
@@ -1351,7 +1383,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-rose-gold-meteorite-dial-126515ln-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-6-55907",
@@ -1379,7 +1411,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-and-sundust-dial-126505/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-6-55980",
@@ -1403,11 +1435,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126505",
-      "price": 61200,
+      "price": 61050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-sundust-dial-126505/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-6-58264",
@@ -1435,7 +1467,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-black-dial-126505-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-6-59209",
@@ -1463,7 +1495,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-rose-gold-chocolate-dial-126505/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-6-eci-10091852071202",
@@ -1491,7 +1523,7 @@ const BUYER_MATCHES = [
       "dialColor": "Chocolate Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126505-cosmograph-daytona-18k-rose-gold-chocolate-index-dial-oyster-bracelet-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-54446",
@@ -1515,11 +1547,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116515LN",
-      "price": 43100,
+      "price": 42950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-black-dial-116515ln-7/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-54880",
@@ -1543,11 +1575,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116515LN",
-      "price": 47050,
+      "price": 46900,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-black-ceramic-bezel-pink-diamond-dial-116515ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-56385",
@@ -1571,11 +1603,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116515LN",
-      "price": 44100,
+      "price": 43950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-brown-dial-116515ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-58085",
@@ -1603,35 +1635,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-black-diamond-dial-116515ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
-  },
-  {
-    "id": "match-fbgrp-wtb-mjwhuang-7-58440",
-    "matchType": "ref",
-    "lead": {
-      "id": "fbgrp-wtb-mjwhuang-7",
-      "source": "FB Group",
-      "sourceDetail": "Moda Watch Club - WTB/ISO",
-      "title": "WTB New & Preowned 116515LN Chocolate Arabic",
-      "brand": "Rolex",
-      "model": null,
-      "nickname": null,
-      "ref": "116515LN",
-      "buyerName": "Mjw Huang",
-      "url": null
-    },
-    "inventoryItem": {
-      "id": 58440,
-      "store": "WPB Watch Co",
-      "name": "Rolex Daytona Rose Gold Brown Arabic Dial 116515LN",
-      "brand": "Rolex",
-      "model": "Daytona",
-      "ref": "116515LN",
-      "price": 37750,
-      "dialColor": null,
-      "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-brown-arabic-dial-116515ln/"
-    },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-58743",
@@ -1659,7 +1663,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-brown-arabic-dial-116515ln-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-59650",
@@ -1687,7 +1691,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-rose-gold-brown-arabic-dial-116515ln-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-eci-10442896245026",
@@ -1715,7 +1719,7 @@ const BUYER_MATCHES = [
       "dialColor": "Chocolate",
       "url": "https://ecijewelers.com/products/rolex-116515ln-daytona-18k-rose-gold-chocolate-arabic-dial-black-ceramic-bezel-oysterflex-bracelet-box-and-papers-2015"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-wtb-mjwhuang-7-eci-10147467985186",
@@ -1743,7 +1747,7 @@ const BUYER_MATCHES = [
       "dialColor": "Chocolate",
       "url": "https://ecijewelers.com/products/rolex-116515ln-daytona-18k-rose-gold-chocolate-arabic-dial-black-ceramic-bezel-oysterflex-bracelet-box-and-papers-2018"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.550Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-126610ln-54786",
@@ -1771,7 +1775,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-black-dial-126610ln-7/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-126610ln-55376",
@@ -1799,7 +1803,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-black-bezel-stainless-steel-black-dial-126610ln-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-126610ln-59568",
@@ -1827,7 +1831,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-black-dial-126610ln-9/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-126610ln-eci-10307630596386",
@@ -1855,7 +1859,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-126610ln-submariner-date-41-mm-ceramic-bezel-black-dial-stainless-steel-box-and-papers-2027"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-54215",
@@ -1879,11 +1883,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Submariner Date",
       "ref": "126610LV",
-      "price": 17025,
+      "price": 16875,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-54227",
@@ -1911,7 +1915,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-55134",
@@ -1939,35 +1943,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
-  },
-  {
-    "id": "match-fbgrp-moda-jorgeahe-kermit-59695",
-    "matchType": "ref",
-    "lead": {
-      "id": "fbgrp-moda-jorgeahe-kermit",
-      "source": "FB Group",
-      "sourceDetail": "Moda Watch Club - WTB/ISO",
-      "title": "Wtb Kermit 126610LV full set",
-      "brand": "Rolex",
-      "model": "Submariner",
-      "nickname": "Kermit",
-      "ref": "126610LV",
-      "buyerName": "Jorge Ahe",
-      "url": null
-    },
-    "inventoryItem": {
-      "id": 59695,
-      "store": "WPB Watch Co",
-      "name": "Rolex Submariner Date “Starbucks” Stainless Steel Black Dial 126610LV",
-      "brand": "Rolex",
-      "model": "Submariner Date",
-      "ref": "126610LV",
-      "price": 18150,
-      "dialColor": null,
-      "url": "https://wpbwatchco.com/product/rolex-submariner-date-starbucks-stainless-steel-black-dial-126610lv/"
-    },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-59963",
@@ -1995,7 +1971,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-starbucks-stainless-steel-black-dial-126610lv-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-eci-10142388650274",
@@ -2023,7 +1999,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-126610lv-submariner-date-41-mm-starbucks-green-bezel-black-dial-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-jorgeahe-kermit-eci-9710379761954",
@@ -2051,7 +2027,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-126610lv-submariner-date-41-mm-green-bezel-black-dial-starbucks-complete-set-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.483Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-52247",
@@ -2079,7 +2055,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-white-gold-pink-jubilee-diamond-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-55978",
@@ -2107,7 +2083,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-silver-dial-126234-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-56990",
@@ -2135,7 +2111,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-silver-dial-126234-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-57560",
@@ -2159,11 +2135,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Datejust",
       "ref": "126234",
-      "price": 13900,
+      "price": 13750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-blue-roman-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-58130",
@@ -2191,7 +2167,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-mint-green-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-58407",
@@ -2219,7 +2195,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-black-dial-126234-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-58489",
@@ -2247,7 +2223,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-silver-dial-126234-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-58671",
@@ -2275,7 +2251,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-brown-roman-viix-diamond-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-59981",
@@ -2303,7 +2279,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-blue-dial-126234-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-60280",
@@ -2331,7 +2307,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-stainless-steel-and-white-gold-silver-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-60360",
@@ -2359,7 +2335,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-stainless-steel-and-white-gold-black-diamond-dial-126234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-eci-10130689655074",
@@ -2387,7 +2363,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126234-datejust-36-mm-fluted-bezel-blue-index-dial-jubilee-bracelet-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-grahammoda-126234-eci-10043313750306",
@@ -2415,7 +2391,7 @@ const BUYER_MATCHES = [
       "dialColor": "Silver Index",
       "url": "https://ecijewelers.com/products/rolex-126234-datejust-36-mm-fluted-bezel-white-roman-dial-jubilee-bracelet-box-and-papers-2021-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.551Z"
   },
   {
     "id": "match-fbgrp-moda-bennyrich-228239-58979",
@@ -2443,7 +2419,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-40-white-gold-blue-roman-dial-228239/"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-bennyrich-228239-eci-10431616450850",
@@ -2471,7 +2447,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Bevelled Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-228239-day-date-40-mm-18k-white-gold-fluted-bezel-blue-bevelled-roman-dial-president-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.484Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-davidkim-16234-52708",
@@ -2499,7 +2475,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-white-gold-white-roman-dial-16234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-davidkim-16234-54410",
@@ -2527,7 +2503,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-white-gold-silver-roman-dial-16234-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-davidkim-16234-55655",
@@ -2555,7 +2531,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-white-gold-mop-arabic-dial-16234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-davidkim-16234-55807",
@@ -2583,7 +2559,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-silver-dial-16234-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-fbgrp-moda-davidkim-16234-57636",
@@ -2611,7 +2587,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-datejust-36-stainless-steel-and-white-gold-blue-roman-dial-16234/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb1-54634",
@@ -2639,7 +2615,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb1-57615",
@@ -2663,11 +2639,39 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Sky-Dweller",
       "ref": "336935",
-      "price": 66450,
+      "price": 66300,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-grey-stick-dial-336935/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
+  },
+  {
+    "id": "match-wa-336935-wtb1-58866",
+    "matchType": "ref",
+    "lead": {
+      "id": "wa-336935-wtb1",
+      "source": "WhatsApp",
+      "sourceDetail": "US Verified Dealers Only",
+      "title": "WTB 336935 blue sky oyster mint full set",
+      "brand": "Rolex",
+      "model": "Sky-Dweller",
+      "nickname": null,
+      "ref": "336935",
+      "buyerName": null,
+      "url": null
+    },
+    "inventoryItem": {
+      "id": 58866,
+      "store": "WPB Watch Co",
+      "name": "Rolex Sky-Dweller Rose Gold Chocolate Dial 336935",
+      "brand": "Rolex",
+      "model": "Sky-Dweller",
+      "ref": "336935",
+      "price": 59300,
+      "dialColor": null,
+      "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935-3/"
+    },
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb1-58984",
@@ -2695,7 +2699,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-blue-stick-dial-336935-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb1-61151",
@@ -2723,7 +2727,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb1-eci-10433179681058",
@@ -2751,7 +2755,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Dial",
       "url": "https://ecijewelers.com/products/rolex-336935-sky-dweller-42-mm-18k-rose-gold-fluted-bezel-blue-index-dial-jubilee-bracelet-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.552Z"
   },
   {
     "id": "match-wa-336935-wtb2-54634",
@@ -2779,7 +2783,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-wa-336935-wtb2-57615",
@@ -2803,11 +2807,39 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Sky-Dweller",
       "ref": "336935",
-      "price": 66450,
+      "price": 66300,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-grey-stick-dial-336935/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
+  },
+  {
+    "id": "match-wa-336935-wtb2-58866",
+    "matchType": "ref",
+    "lead": {
+      "id": "wa-336935-wtb2",
+      "source": "WhatsApp",
+      "sourceDetail": "ONLY WTB & NTQ: NO SELLING",
+      "title": "336935 jubilee blue",
+      "brand": "Rolex",
+      "model": "Sky-Dweller",
+      "nickname": null,
+      "ref": "336935",
+      "buyerName": null,
+      "url": null
+    },
+    "inventoryItem": {
+      "id": 58866,
+      "store": "WPB Watch Co",
+      "name": "Rolex Sky-Dweller Rose Gold Chocolate Dial 336935",
+      "brand": "Rolex",
+      "model": "Sky-Dweller",
+      "ref": "336935",
+      "price": 59300,
+      "dialColor": null,
+      "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935-3/"
+    },
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-wa-336935-wtb2-58984",
@@ -2835,7 +2867,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-blue-stick-dial-336935-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-wa-336935-wtb2-61151",
@@ -2863,7 +2895,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-sky-dweller-rose-gold-chocolate-dial-336935-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-wa-336935-wtb2-eci-10433179681058",
@@ -2891,7 +2923,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Dial",
       "url": "https://ecijewelers.com/products/rolex-336935-sky-dweller-42-mm-18k-rose-gold-fluted-bezel-blue-index-dial-jubilee-bracelet-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-1-126619LB-54531",
@@ -2919,7 +2951,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-white-gold-black-dial-126619lb-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-1-126619LB-54669",
@@ -2943,11 +2975,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Submariner Date",
       "ref": "126619LB",
-      "price": 37750,
+      "price": 37600,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-white-gold-black-dial-126619lb-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.485Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-51025",
@@ -2971,11 +3003,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 13900,
+      "price": 13500,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-beige-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-52605",
@@ -2999,11 +3031,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 10350,
+      "price": 10200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-black-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-56484",
@@ -3031,7 +3063,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-277200/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-58140",
@@ -3059,7 +3091,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-blue-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-59962",
@@ -3087,7 +3119,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-134300-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.553Z"
   },
   {
     "id": "match-ic-wtb-live-3-134300-eci-10116938826018",
@@ -3115,7 +3147,7 @@ const BUYER_MATCHES = [
       "dialColor": "Pistachio Dial",
       "url": "https://ecijewelers.com/products/rolex-134300-oyster-perpetual-41-mm-smooth-bezel-pistachio-dial-oyster-bracelet-box-and-papers-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.554Z"
   },
   {
     "id": "match-ic-wtb-live-4-128235-56743",
@@ -3139,11 +3171,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Day-Date",
       "ref": "128235",
-      "price": 51900,
+      "price": 51750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36mm-rose-gold-chocolate-diamond-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.554Z"
   },
   {
     "id": "match-ic-wtb-live-4-128235-59690",
@@ -3171,7 +3203,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36-rose-gold-white-roman-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.554Z"
   },
   {
     "id": "match-ic-wtb-live-4-128235-eci-10153026060578",
@@ -3199,7 +3231,7 @@ const BUYER_MATCHES = [
       "dialColor": "White Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-128235-day-date-36-mm-18k-rose-gold-fluted-bezel-white-roman-dial-president-bracelet-box-and-papers-2024"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.554Z"
   },
   {
     "id": "match-ic-wtb-live-4-128235-eci-10048366379298",
@@ -3227,7 +3259,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126281rbr-datejust-36-mm-18k-rose-gold-rose-roman-dial-jubilee-bracelet-box-and-papers-2025-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.486Z"
+    "matchedAt": "2026-10-10T20:27:13.554Z"
   },
   {
     "id": "match-ic-wtb-live-5-116710BLNR-51792",
@@ -3251,11 +3283,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "GMT-Master II",
       "ref": "116710LN",
-      "price": 14400,
+      "price": 13950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-stainless-steel-black-dial-116710ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-5-116710BLNR-57038",
@@ -3283,7 +3315,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-yellow-gold-green-dial-116718ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-5-116710BLNR-57893",
@@ -3311,7 +3343,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-pepsi-white-gold-black-dial-116719blro/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-52324",
@@ -3339,7 +3371,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-52870",
@@ -3363,11 +3395,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22200,
+      "price": 22050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-55004",
@@ -3391,11 +3423,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22950,
+      "price": 22800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-58741",
@@ -3423,7 +3455,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-59802",
@@ -3451,7 +3483,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-61362",
@@ -3479,7 +3511,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-white-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-eci-10442933600546",
@@ -3507,7 +3539,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-champagne-index-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-0-116503-eci-10131916423458",
@@ -3535,7 +3567,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-black-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.487Z"
+    "matchedAt": "2026-10-10T20:27:13.555Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-51025",
@@ -3559,11 +3591,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 13900,
+      "price": 13500,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-beige-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-52605",
@@ -3587,11 +3619,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 10350,
+      "price": 10200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-black-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-56484",
@@ -3619,7 +3651,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-277200/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-58140",
@@ -3647,7 +3679,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-blue-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-59962",
@@ -3675,7 +3707,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-134300-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-4-134300-eci-10116938826018",
@@ -3703,7 +3735,7 @@ const BUYER_MATCHES = [
       "dialColor": "Pistachio Dial",
       "url": "https://ecijewelers.com/products/rolex-134300-oyster-perpetual-41-mm-smooth-bezel-pistachio-dial-oyster-bracelet-box-and-papers-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-5-128235-56743",
@@ -3727,11 +3759,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Day-Date",
       "ref": "128235",
-      "price": 51900,
+      "price": 51750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36mm-rose-gold-chocolate-diamond-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-5-128235-59690",
@@ -3759,7 +3791,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36-rose-gold-white-roman-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-5-128235-eci-10153026060578",
@@ -3787,7 +3819,7 @@ const BUYER_MATCHES = [
       "dialColor": "White Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-128235-day-date-36-mm-18k-rose-gold-fluted-bezel-white-roman-dial-president-bracelet-box-and-papers-2024"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-5-128235-eci-10048366379298",
@@ -3815,7 +3847,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126281rbr-datejust-36-mm-18k-rose-gold-rose-roman-dial-jubilee-bracelet-box-and-papers-2025-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-6-116710BLNR-51792",
@@ -3839,11 +3871,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "GMT-Master II",
       "ref": "116710LN",
-      "price": 14400,
+      "price": 13950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-stainless-steel-black-dial-116710ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-6-116710BLNR-57038",
@@ -3871,7 +3903,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-yellow-gold-green-dial-116718ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-6-116710BLNR-57893",
@@ -3899,7 +3931,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-pepsi-white-gold-black-dial-116719blro/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-54215",
@@ -3923,11 +3955,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Submariner Date",
       "ref": "126610LV",
-      "price": 17025,
+      "price": 16875,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-54227",
@@ -3955,7 +3987,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-55134",
@@ -3983,35 +4015,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-stainless-steel-starbucks-black-dial-126610lv-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
-  },
-  {
-    "id": "match-ic-wtb-live-0-126610LV-59695",
-    "matchType": "ref",
-    "lead": {
-      "id": "ic-wtb-live-0-126610LV",
-      "source": "InventoryConnect Marketplace",
-      "sourceDetail": "Wanted (WTB)",
-      "title": "WANTED: Rolex Submariner - Ref. 126610LV · full_set · 2023–… - House of Tashan",
-      "brand": "Rolex",
-      "model": "Rolex Submariner",
-      "nickname": null,
-      "ref": "126610LV",
-      "buyerName": "9/14/2026",
-      "url": null
-    },
-    "inventoryItem": {
-      "id": 59695,
-      "store": "WPB Watch Co",
-      "name": "Rolex Submariner Date “Starbucks” Stainless Steel Black Dial 126610LV",
-      "brand": "Rolex",
-      "model": "Submariner Date",
-      "ref": "126610LV",
-      "price": 18150,
-      "dialColor": null,
-      "url": "https://wpbwatchco.com/product/rolex-submariner-date-starbucks-stainless-steel-black-dial-126610lv/"
-    },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-59963",
@@ -4039,7 +4043,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-submariner-date-starbucks-stainless-steel-black-dial-126610lv-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-eci-10142388650274",
@@ -4067,7 +4071,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-126610lv-submariner-date-41-mm-starbucks-green-bezel-black-dial-box-and-papers-2026"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-0-126610LV-eci-9710379761954",
@@ -4095,7 +4099,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-126610lv-submariner-date-41-mm-green-bezel-black-dial-starbucks-complete-set-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.488Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-52324",
@@ -4123,7 +4127,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-52870",
@@ -4147,11 +4151,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22200,
+      "price": 22050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-55004",
@@ -4175,11 +4179,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22950,
+      "price": 22800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-58741",
@@ -4207,7 +4211,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-59802",
@@ -4235,7 +4239,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-61362",
@@ -4263,7 +4267,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-white-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-eci-10442933600546",
@@ -4291,7 +4295,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-champagne-index-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-1-116503-eci-10131916423458",
@@ -4319,7 +4323,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-black-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.556Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-51025",
@@ -4343,11 +4347,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 13900,
+      "price": 13500,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-beige-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-52605",
@@ -4371,11 +4375,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 10350,
+      "price": 10200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-black-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-56484",
@@ -4403,7 +4407,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-277200/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-58140",
@@ -4431,7 +4435,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-blue-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-59962",
@@ -4459,7 +4463,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-134300-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-5-134300-eci-10116938826018",
@@ -4487,7 +4491,7 @@ const BUYER_MATCHES = [
       "dialColor": "Pistachio Dial",
       "url": "https://ecijewelers.com/products/rolex-134300-oyster-perpetual-41-mm-smooth-bezel-pistachio-dial-oyster-bracelet-box-and-papers-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-6-128235-56743",
@@ -4511,11 +4515,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Day-Date",
       "ref": "128235",
-      "price": 51900,
+      "price": 51750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36mm-rose-gold-chocolate-diamond-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-6-128235-59690",
@@ -4543,7 +4547,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36-rose-gold-white-roman-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-6-128235-eci-10153026060578",
@@ -4571,7 +4575,7 @@ const BUYER_MATCHES = [
       "dialColor": "White Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-128235-day-date-36-mm-18k-rose-gold-fluted-bezel-white-roman-dial-president-bracelet-box-and-papers-2024"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-6-128235-eci-10048366379298",
@@ -4599,7 +4603,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126281rbr-datejust-36-mm-18k-rose-gold-rose-roman-dial-jubilee-bracelet-box-and-papers-2025-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.489Z"
+    "matchedAt": "2026-10-10T20:27:13.557Z"
   },
   {
     "id": "match-ic-wtb-live-7-116710BLNR-51792",
@@ -4623,11 +4627,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "GMT-Master II",
       "ref": "116710LN",
-      "price": 14400,
+      "price": 13950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-stainless-steel-black-dial-116710ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-7-116710BLNR-57038",
@@ -4655,7 +4659,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-yellow-gold-green-dial-116718ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-7-116710BLNR-57893",
@@ -4683,7 +4687,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-pepsi-white-gold-black-dial-116719blro/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-1-6827-eci-10048041353506",
@@ -4711,7 +4715,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Diamond Dial",
       "url": "https://ecijewelers.com/products/rolex-18238-day-date36-mm-champagne-stick-dial-president-bracelet-1993-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-52324",
@@ -4739,7 +4743,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-52870",
@@ -4763,11 +4767,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22200,
+      "price": 22050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-55004",
@@ -4791,11 +4795,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22950,
+      "price": 22800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-58741",
@@ -4823,7 +4827,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-59802",
@@ -4851,7 +4855,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-61362",
@@ -4879,7 +4883,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-white-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-eci-10442933600546",
@@ -4907,7 +4911,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-champagne-index-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-2-116503-eci-10131916423458",
@@ -4935,7 +4939,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-black-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.490Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-54510",
@@ -4959,11 +4963,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38100,
+      "price": 37950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-54523",
@@ -4987,11 +4991,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38350,
+      "price": 38200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-54524",
@@ -5015,11 +5019,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38850,
+      "price": 38700,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-6/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-54803",
@@ -5047,7 +5051,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-7/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-55125",
@@ -5071,11 +5075,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 39000,
+      "price": 38850,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-8/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-55129",
@@ -5099,11 +5103,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 39200,
+      "price": 39050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-9/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-55370",
@@ -5127,11 +5131,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38950,
+      "price": 38800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-steel-ceramic-bezel-126500ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-55765",
@@ -5155,11 +5159,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38950,
+      "price": 38800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-10/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-58089",
@@ -5187,7 +5191,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-black-dial-126500ln-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-59390",
@@ -5215,7 +5219,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-stainless-steel-black-dial-126500ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-0-126500ln-61030",
@@ -5243,7 +5247,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-black-dial-126500ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.558Z"
   },
   {
     "id": "match-ic-wtb-live-1-116500ln-54305",
@@ -5271,7 +5275,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-ceramic-bezel-white-dial-116500ln-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-1-116500ln-55976",
@@ -5299,7 +5303,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-ceramic-bezel-white-dial-116500ln-6/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-2-PAM01124-53072",
@@ -5327,7 +5331,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-s-brabus-carbotech-skeletonized-black-and-green-dial-pam01283/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-2-PAM01124-53387",
@@ -5355,7 +5359,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-navyseals-stainless-steel-ceramic-grey-dial-pam01402/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-3-Pam01441-53072",
@@ -5383,7 +5387,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-s-brabus-carbotech-skeletonized-black-and-green-dial-pam01283/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-3-Pam01441-53387",
@@ -5411,7 +5415,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-navyseals-stainless-steel-ceramic-grey-dial-pam01402/"
     },
-    "matchedAt": "2026-10-03T19:27:47.491Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-5-6827-eci-10048041353506",
@@ -5439,7 +5443,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Diamond Dial",
       "url": "https://ecijewelers.com/products/rolex-18238-day-date36-mm-champagne-stick-dial-president-bracelet-1993-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-52324",
@@ -5467,7 +5471,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-52870",
@@ -5491,11 +5495,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22200,
+      "price": 22050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-55004",
@@ -5519,11 +5523,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22950,
+      "price": 22800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-58741",
@@ -5551,7 +5555,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-59802",
@@ -5579,7 +5583,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-61362",
@@ -5607,7 +5611,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-white-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-eci-10442933600546",
@@ -5635,7 +5639,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-champagne-index-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-6-116503-eci-10131916423458",
@@ -5663,7 +5667,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-black-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.559Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-51025",
@@ -5687,11 +5691,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 13900,
+      "price": 13500,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-beige-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-52605",
@@ -5715,11 +5719,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 10350,
+      "price": 10200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-black-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-56484",
@@ -5747,7 +5751,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-277200/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-58140",
@@ -5775,7 +5779,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-blue-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-59962",
@@ -5803,7 +5807,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-134300-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-9-134300-eci-10116938826018",
@@ -5831,7 +5835,7 @@ const BUYER_MATCHES = [
       "dialColor": "Pistachio Dial",
       "url": "https://ecijewelers.com/products/rolex-134300-oyster-perpetual-41-mm-smooth-bezel-pistachio-dial-oyster-bracelet-box-and-papers-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-10-128235-56743",
@@ -5855,11 +5859,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Day-Date",
       "ref": "128235",
-      "price": 51900,
+      "price": 51750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36mm-rose-gold-chocolate-diamond-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-10-128235-59690",
@@ -5887,7 +5891,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36-rose-gold-white-roman-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-10-128235-eci-10153026060578",
@@ -5915,7 +5919,7 @@ const BUYER_MATCHES = [
       "dialColor": "White Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-128235-day-date-36-mm-18k-rose-gold-fluted-bezel-white-roman-dial-president-bracelet-box-and-papers-2024"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-10-128235-eci-10048366379298",
@@ -5943,7 +5947,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126281rbr-datejust-36-mm-18k-rose-gold-rose-roman-dial-jubilee-bracelet-box-and-papers-2025-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.492Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-11-116710BLNR-51792",
@@ -5967,11 +5971,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "GMT-Master II",
       "ref": "116710LN",
-      "price": 14400,
+      "price": 13950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-stainless-steel-black-dial-116710ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-11-116710BLNR-57038",
@@ -5999,7 +6003,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-yellow-gold-green-dial-116718ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-11-116710BLNR-57893",
@@ -6027,7 +6031,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-pepsi-white-gold-black-dial-116719blro/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-0-26470BA-61205",
@@ -6055,7 +6059,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/audemars-piguet-royal-oak-offshore-chronograph-rose-gold-black-arabic-dial-26470or-oo-a002cr-02/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-54510",
@@ -6079,11 +6083,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38100,
+      "price": 37950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-54523",
@@ -6107,11 +6111,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38350,
+      "price": 38200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-54524",
@@ -6135,11 +6139,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38850,
+      "price": 38700,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-6/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-54803",
@@ -6167,7 +6171,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-7/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-55125",
@@ -6191,11 +6195,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 39000,
+      "price": 38850,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-8/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-55129",
@@ -6219,11 +6223,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 39200,
+      "price": 39050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-9/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-55370",
@@ -6247,11 +6251,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38950,
+      "price": 38800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-steel-ceramic-bezel-126500ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-55765",
@@ -6275,11 +6279,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "126500LN",
-      "price": 38950,
+      "price": 38800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-white-dial-126500ln-10/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-58089",
@@ -6307,7 +6311,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-black-dial-126500ln-4/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-59390",
@@ -6335,7 +6339,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-cosmograph-stainless-steel-black-dial-126500ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-1-126500ln-61030",
@@ -6363,7 +6367,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-black-dial-126500ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.560Z"
   },
   {
     "id": "match-ic-wtb-live-2-116500ln-54305",
@@ -6391,7 +6395,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-ceramic-bezel-white-dial-116500ln-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-2-116500ln-55976",
@@ -6419,7 +6423,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-ceramic-bezel-white-dial-116500ln-6/"
     },
-    "matchedAt": "2026-10-03T19:27:47.493Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-3-PAM01124-53072",
@@ -6447,7 +6451,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-s-brabus-carbotech-skeletonized-black-and-green-dial-pam01283/"
     },
-    "matchedAt": "2026-10-03T19:27:47.494Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-3-PAM01124-53387",
@@ -6475,7 +6479,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-navyseals-stainless-steel-ceramic-grey-dial-pam01402/"
     },
-    "matchedAt": "2026-10-03T19:27:47.494Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-4-Pam01441-53072",
@@ -6503,7 +6507,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-s-brabus-carbotech-skeletonized-black-and-green-dial-pam01283/"
     },
-    "matchedAt": "2026-10-03T19:27:47.494Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-4-Pam01441-53387",
@@ -6531,7 +6535,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/panerai-submersible-navyseals-stainless-steel-ceramic-grey-dial-pam01402/"
     },
-    "matchedAt": "2026-10-03T19:27:47.494Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-6-6827-eci-10048041353506",
@@ -6559,7 +6563,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Diamond Dial",
       "url": "https://ecijewelers.com/products/rolex-18238-day-date36-mm-champagne-stick-dial-president-bracelet-1993-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.494Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-52324",
@@ -6587,7 +6591,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-52870",
@@ -6611,11 +6615,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22200,
+      "price": 22050,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-yellow-gold-black-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-55004",
@@ -6639,11 +6643,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Daytona",
       "ref": "116503",
-      "price": 22950,
+      "price": 22800,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-58741",
@@ -6671,7 +6675,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-champagne-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-59802",
@@ -6699,7 +6703,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-black-dial-116503/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-61362",
@@ -6727,7 +6731,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-daytona-stainless-steel-and-yellow-gold-white-dial-116503-3/"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-eci-10442933600546",
@@ -6755,7 +6759,7 @@ const BUYER_MATCHES = [
       "dialColor": "Champagne Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-champagne-index-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-7-116503-eci-10131916423458",
@@ -6783,7 +6787,7 @@ const BUYER_MATCHES = [
       "dialColor": "Black Dial",
       "url": "https://ecijewelers.com/products/rolex-116503-daytona-40-mm-two-tone-18k-yellow-gold-black-dial-oyster-bracelet-box-and-papers-2021"
     },
-    "matchedAt": "2026-10-03T19:27:47.495Z"
+    "matchedAt": "2026-10-10T20:27:13.561Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-51025",
@@ -6807,11 +6811,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 13900,
+      "price": 13500,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-beige-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-52605",
@@ -6835,11 +6839,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": null,
       "ref": "134300",
-      "price": 10350,
+      "price": 10200,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-black-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-56484",
@@ -6867,7 +6871,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-277200/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-58140",
@@ -6895,7 +6899,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-blue-stick-dial-134300/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-59962",
@@ -6923,7 +6927,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-oyster-perpetual-stainless-steel-pistachio-dial-134300-2/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-10-134300-eci-10116938826018",
@@ -6951,7 +6955,7 @@ const BUYER_MATCHES = [
       "dialColor": "Pistachio Dial",
       "url": "https://ecijewelers.com/products/rolex-134300-oyster-perpetual-41-mm-smooth-bezel-pistachio-dial-oyster-bracelet-box-and-papers-2025"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-11-128235-56743",
@@ -6975,11 +6979,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "Day-Date",
       "ref": "128235",
-      "price": 51900,
+      "price": 51750,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36mm-rose-gold-chocolate-diamond-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-11-128235-59690",
@@ -7007,7 +7011,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-day-date-36-rose-gold-white-roman-dial-128235/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-11-128235-eci-10153026060578",
@@ -7035,7 +7039,7 @@ const BUYER_MATCHES = [
       "dialColor": "White Roman Dial",
       "url": "https://ecijewelers.com/products/rolex-128235-day-date-36-mm-18k-rose-gold-fluted-bezel-white-roman-dial-president-bracelet-box-and-papers-2024"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-11-128235-eci-10048366379298",
@@ -7063,7 +7067,7 @@ const BUYER_MATCHES = [
       "dialColor": "Blue Index Dial",
       "url": "https://ecijewelers.com/products/rolex-126281rbr-datejust-36-mm-18k-rose-gold-rose-roman-dial-jubilee-bracelet-box-and-papers-2025-copy"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-12-116710BLNR-51792",
@@ -7087,11 +7091,11 @@ const BUYER_MATCHES = [
       "brand": "Rolex",
       "model": "GMT-Master II",
       "ref": "116710LN",
-      "price": 14400,
+      "price": 13950,
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-stainless-steel-black-dial-116710ln-5/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-12-116710BLNR-57038",
@@ -7119,7 +7123,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-yellow-gold-green-dial-116718ln/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   },
   {
     "id": "match-ic-wtb-live-12-116710BLNR-57893",
@@ -7147,7 +7151,7 @@ const BUYER_MATCHES = [
       "dialColor": null,
       "url": "https://wpbwatchco.com/product/rolex-gmt-master-ii-pepsi-white-gold-black-dial-116719blro/"
     },
-    "matchedAt": "2026-10-03T19:27:47.496Z"
+    "matchedAt": "2026-10-10T20:27:13.562Z"
   }
 ];
 // BUYER_MATCHES_END
@@ -7170,13 +7174,13 @@ function dialColorMatch(rawColor, filterValue) {
   if (!filterValue) return true;
   const cleaned = normalizeDialColor(rawColor);
   if (!cleaned) return false;
-  return cleaned.toLowerCase() === filterValue.toLowerCase();
+  return cleaned.toLowerCase().includes(filterValue.toLowerCase());
 }
 
 
 const S={q:'',src:'',brand:'',color:'',pMin:0,pMax:0,age:0,sort:'new'};
 var _INV=[],_ECI=[],_ECJ=[],_LB=[],_WA2=[],_waItem=null;
-var _DEALS=[],_dealsLoaded=false,_dealsTotal=0,dealsFilter={minScore:1,q:"",sort:"score"};
+var _DEALS=[],_dealsLoaded=false,_dealsTotal=0,dealsFilter={minScore:1,q:"",sort:"score",color:""};
 function $p(p){return p?('$'+Math.round(p).toLocaleString('en-US')):'—';}
 function ago(m){if(m==null)return'date n/a';if(m<60)return m+'m ago';if(m<1440)return Math.round(m/60)+'h ago';return Math.round(m/1440)+'d ago';}
 function nrm(s){return(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');}
@@ -7186,7 +7190,7 @@ function initCounts(){
   fetch('/api/counts').then(r=>r.json()).then(data=>{
     const c=data.counts||{};
     document.getElementById('totalN').textContent=(data.total||0).toLocaleString();
-    ['wr:WatchRecon','wp:WatchPatrol','c24:Chrono24',"bw:Bob's Watches",'ew:European Watch Co','fbg:FB Groups','fbm:FB Marketplace','eb:eBay','wa:WhatsApp','bz:Bezel','ic:InventoryConnect Marketplace','19:The 1916 Company','art:Artimeus','swe:SwissWatchExpo','wl:Watch Limit','wo5:Watches OFF 5TH','asw:Affordable Swiss Watches','etp:Exquisite Timepieces','ash:Ashford','br:Breitling','tud:Tudor','tag:TAG Heuer','lb:Luxury Bazaar','wa2:Watch Affinity','ipw:iPlayWatch','aisw:AIS Watches','elem:Element iN Time','wris:Wrist Aficionado','coll:Collectors1946','gran:Grand Caliber','crmj:CRM Jewelers','prov:Provident Jewelry','topp:Topper Jewelers','mate:Material Good','hqmi:HQ Milton','anal:Analog Shift','time:Timepiece Trading','gray:Gray & Sons','mtti:MT Timepieces','nywm:NY Watch Market','wdro:WatchDrop','winl:Watches International','bvvt:Brandville Vault','wplt:Watch Pilot','luxt:Luxury Time','yurw:YurWatches','vanc:Vance Luxury Group','feld:Feldmar Watch','wywa:WYW ATL','ewbh:Essential Watches','1mtw:1MT Watches','blww:Birmingham Luxury Watches','ecii:ECI Jewelers','ecjj:ECJ Luxe','wpbw:WPB Watch Co','mwll:My Watch LLC','meri:Meridian Timepieces'].forEach(x=>{
+    ['wr:WatchRecon','wp:WatchPatrol','c24:Chrono24',"bw:Bob's Watches",'ew:European Watch Co','fbg:FB Groups','fbm:FB Marketplace','eb:eBay','wa:WhatsApp','bz:Bezel','ic:InventoryConnect Marketplace','19:The 1916 Company','art:Artimeus','swe:SwissWatchExpo','wl:Watch Limit','wo5:Watches OFF 5TH','asw:Affordable Swiss Watches','etp:Exquisite Timepieces','ash:Ashford','br:Breitling','tud:Tudor','tag:TAG Heuer','lb:Luxury Bazaar','wa2:Watch Affinity','ipw:iPlayWatch','aisw:AIS Watches','elem:Element iN Time','wris:Wrist Aficionado','coll:Collectors1946','gran:Grand Caliber','crmj:CRM Jewelers','prov:Provident Jewelry','topp:Topper Jewelers','mate:Material Good','hqmi:HQ Milton','anal:Analog Shift','time:Timepiece Trading','gray:Gray & Sons','mtti:MT Timepieces','nywm:NY Watch Market','wdro:WatchDrop','winl:Watches International','bvvt:Brandville Vault','wplt:Watch Pilot','luxt:Luxury Time','yurw:YurWatches','vanc:Vance Luxury Group','feld:Feldmar Watch','wywa:WYW ATL','ewbh:Essential Watches','1mtw:1MT Watches','blww:Birmingham Luxury Watches','ecii:ECI Jewelers','ecjj:ECJ Luxe','wpbw:WPB Watch Co','mwll:My Watch LLC','meri:Meridian Timepieces','wrlk:Wristlock'].forEach(x=>{
       const[id,src]=x.split(':');const el=document.getElementById('c-'+id);if(el)el.textContent=c[src]||0;
     });
     if(data.brands){document.getElementById('brandSel').innerHTML="<option value=''>All brands</option>"+data.brands.map(b=>"<option value='"+b+"'>"+b+"</option>").join('');}
@@ -7197,7 +7201,7 @@ function initCounts(){
   }).catch(()=>{
     // API failed — fall back to baked-in LISTINGS data
     const c={};LISTINGS.forEach(l=>{c[l.source]=(c[l.source]||0)+1;});
-    ['wr:WatchRecon','wp:WatchPatrol','c24:Chrono24',"bw:Bob's Watches",'ew:European Watch Co','fbg:FB Groups','fbm:FB Marketplace','eb:eBay','wa:WhatsApp','bz:Bezel','ic:InventoryConnect Marketplace','19:The 1916 Company','art:Artimeus','swe:SwissWatchExpo','wl:Watch Limit','wo5:Watches OFF 5TH','asw:Affordable Swiss Watches','etp:Exquisite Timepieces','ash:Ashford','br:Breitling','tud:Tudor','tag:TAG Heuer','lb:Luxury Bazaar','wa2:Watch Affinity','ipw:iPlayWatch','aisw:AIS Watches','elem:Element iN Time','wris:Wrist Aficionado','coll:Collectors1946','gran:Grand Caliber','crmj:CRM Jewelers','prov:Provident Jewelry','topp:Topper Jewelers','mate:Material Good','hqmi:HQ Milton','anal:Analog Shift','time:Timepiece Trading','gray:Gray & Sons','mtti:MT Timepieces','nywm:NY Watch Market','wdro:WatchDrop','winl:Watches International','bvvt:Brandville Vault','wplt:Watch Pilot','luxt:Luxury Time','yurw:YurWatches','vanc:Vance Luxury Group','feld:Feldmar Watch','wywa:WYW ATL','ewbh:Essential Watches','1mtw:1MT Watches','blww:Birmingham Luxury Watches','ecii:ECI Jewelers','ecjj:ECJ Luxe','wpbw:WPB Watch Co','mwll:My Watch LLC','meri:Meridian Timepieces'].forEach(x=>{
+    ['wr:WatchRecon','wp:WatchPatrol','c24:Chrono24',"bw:Bob's Watches",'ew:European Watch Co','fbg:FB Groups','fbm:FB Marketplace','eb:eBay','wa:WhatsApp','bz:Bezel','ic:InventoryConnect Marketplace','19:The 1916 Company','art:Artimeus','swe:SwissWatchExpo','wl:Watch Limit','wo5:Watches OFF 5TH','asw:Affordable Swiss Watches','etp:Exquisite Timepieces','ash:Ashford','br:Breitling','tud:Tudor','tag:TAG Heuer','lb:Luxury Bazaar','wa2:Watch Affinity','ipw:iPlayWatch','aisw:AIS Watches','elem:Element iN Time','wris:Wrist Aficionado','coll:Collectors1946','gran:Grand Caliber','crmj:CRM Jewelers','prov:Provident Jewelry','topp:Topper Jewelers','mate:Material Good','hqmi:HQ Milton','anal:Analog Shift','time:Timepiece Trading','gray:Gray & Sons','mtti:MT Timepieces','nywm:NY Watch Market','wdro:WatchDrop','winl:Watches International','bvvt:Brandville Vault','wplt:Watch Pilot','luxt:Luxury Time','yurw:YurWatches','vanc:Vance Luxury Group','feld:Feldmar Watch','wywa:WYW ATL','ewbh:Essential Watches','1mtw:1MT Watches','blww:Birmingham Luxury Watches','ecii:ECI Jewelers','ecjj:ECJ Luxe','wpbw:WPB Watch Co','mwll:My Watch LLC','meri:Meridian Timepieces','wrlk:Wristlock'].forEach(x=>{
       const[id,src]=x.split(':');document.getElementById('c-'+id).textContent=c[src]||0;
     });
     document.getElementById('totalN').textContent=LISTINGS.length.toLocaleString();
@@ -7467,15 +7471,25 @@ async function waStatus(){
 }
 async function connectWa(){
   await fetch('/api/wa/connect');
+  document.getElementById('waStatus').innerHTML='<div style="font-size:11px;color:var(--text-muted)">Generating QR code...</div>';
+  let lastQR='';
   let attempts=0;
   const poll=setInterval(async()=>{
     attempts++;
     const d=await fetch('/api/wa/qr').then(r=>r.json());
+    if(d.status==='ready'){clearInterval(poll);waStatus();return;}
     if(d.qr){
-      document.getElementById('waStatus').innerHTML='<div style="font-size:11px;color:var(--text-muted)">Scan this QR in WhatsApp &rarr; Linked Devices:</div><img src="'+d.qr+'" style="width:200px;height:200px;margin-top:8px;border-radius:8px;">';
+      if(d.qr!==lastQR){
+        lastQR=d.qr;
+        const el=document.getElementById('waStatus');
+        el.innerHTML='<div style="font-size:11px;color:var(--text-muted);margin-bottom:4px;">Scan in WhatsApp &rarr; Linked Devices &rarr; Link a Device</div><img id="waQRImg" src="'+d.qr+'" style="width:220px;height:220px;border-radius:8px;display:block;"><div style="font-size:10px;color:var(--text-muted);margin-top:4px;">QR refreshes automatically</div>';
+      } else {
+        const img=document.getElementById('waQRImg');
+        if(img) img.src=d.qr+'?t='+Date.now();
+      }
     }
-    if(d.status==='ready'||attempts>20){clearInterval(poll);waStatus();}
-  },2000);
+    if(attempts>120){clearInterval(poll);}
+  },500);
 }
 async function sendWaMsg(){
   const msg=document.getElementById('waMsgBox').value;
@@ -7842,6 +7856,13 @@ async function loadDeals() {
     st.textContent = 'Error loading deals: ' + e.message;
     _DEALS = [];
   }
+  // Populate dial color dropdown from loaded deals
+  const dealsColorSel = document.getElementById('dealsColorSel');
+  if (dealsColorSel) {
+    const dealColors = [...new Set(_DEALS.map(l => normalizeDialColor(l.dialColor)).filter(Boolean))].sort();
+    const cur = dealsColorSel.value;
+    dealsColorSel.innerHTML = '<option value="">Any color</option>' + dealColors.map(c => `<option value="${c.toLowerCase()}"${cur===c.toLowerCase()?' selected':''}>${c}</option>`).join('');
+  }
   renderDeals();
 }
 
@@ -7850,7 +7871,13 @@ function renderDeals() {
   const ct   = document.getElementById('dealsCount');
   const badge = document.getElementById('dealsBadge');
 
-  let items = _DEALS;
+  let items = _DEALS.filter(l => {
+    if (dealsFilter.color) {
+      const dc = normalizeDialColor(l.dialColor);
+      if (!dc || !dc.toLowerCase().includes(dealsFilter.color)) return false;
+    }
+    return true;
+  });
 
   if (dealsFilter.sort === 'discount') items.sort((a, b) => (b.discountPct - a.discountPct));
   else if (dealsFilter.sort === 'price') items.sort((a, b) => (a.price - b.price));
@@ -7875,7 +7902,7 @@ function renderDeals() {
       ? `<img src="${l.imageUrl}" onerror="this.style.display='none'" loading="lazy">`
       : '&#8987;';
 
-    return `<div class="card" style="cursor:pointer;touch-action:manipulation;" onclick="showDealHistory('${l.id}','${(l.ref||'').replace(/'/g,"\\'")}','${(l.title||'').replace(/'/g,"\\'")}')">
+    return `<div class="card" style="cursor:pointer;touch-action:manipulation;" onclick="showDealHistory('${l.id}','${(l.ref||'').replace(/'/g,"\\'")}','${(l.title||'').replace(/'/g,"\\'")}','${(normalizeDialColor(l.dialColor)||'').replace(/'/g,"\\'")}')">
       <div class="thumb">${imgHtml}</div>
       <div>
         <div class="card-top">
@@ -7885,6 +7912,7 @@ function renderDeals() {
         </div>
         <div class="ct">${l.title || '—'}</div>
         <div class="cm">${[l.brand, l.ref].filter(Boolean).join(' · ')}</div>
+        ${normalizeDialColor(l.dialColor) ? `<div style="font-size:11px;color:var(--text-muted);margin-top:2px;">&#9679; ${normalizeDialColor(l.dialColor)}</div>` : ''}
         ${l.medianPrice ? `<div style="font-size:11px;color:var(--text-muted);margin-top:3px;">Market median: $${l.medianPrice.toLocaleString()} · ${l.medianSamples} listings</div>` : ''}
       </div>
       <div class="cp" style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;min-width:120px;">
@@ -7902,10 +7930,10 @@ function renderDeals() {
   }).join('');
 }
 
-async function showDealHistory(id, ref, title) {
+async function showDealHistory(id, ref, title, dialColor) {
   if (window._dealLoading) return; // prevent double-tap
   window._dealLoading = true;
-  window._lastId = id; window._lastRef = ref; window._lastTitle = title;
+  window._lastId = id; window._lastRef = ref; window._lastTitle = title; window._lastDialColor = dialColor || '';
   const panel = document.getElementById('dealsSparkPanel');
   openMktDrawer(); // open drawer immediately so user gets feedback
   panel.innerHTML = `<div style="color:var(--text-muted);font-size:13px;margin-top:40px;text-align:center;">Loading market data…</div>`;
@@ -7922,7 +7950,7 @@ async function showDealHistory(id, ref, title) {
 
     // Market stats section (always show if we have data)
     if (mktData.ok && mktData.count > 0) {
-      html += renderMarketStats(mktData, title, ref);
+      html += renderMarketStats(mktData, title, ref, dialColor);
     } else {
       html += `<div style="color:var(--text-muted);font-size:12px;text-align:center;margin-top:30px;">No market data for this ref.</div>`;
     }
@@ -8019,7 +8047,7 @@ function renderPriceTrend(d, ref) {
 </div>`;
 }
 
-function renderMarketStats(d, title, ref) {
+function renderMarketStats(d, title, ref, dialColor) {
   const fmt = n => '$' + Math.round(n).toLocaleString();
   const maxHist = Math.max(...d.hist);
 
@@ -8050,7 +8078,7 @@ function renderMarketStats(d, title, ref) {
 
   return `
     <div style="font-size:16px;font-weight:700;color:var(--text);margin-bottom:4px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${title || ref || 'Market Stats'}</div>
-    <div style="font-size:13px;color:var(--text-muted);margin-bottom:16px;"><span onclick="showRefListings(\'${ref}\',null)" style="cursor:pointer;text-decoration:underline;text-underline-offset:2px;" title="Click to see all listings">${d.count} listings</span> · Ref ${ref}</div>
+    <div style="font-size:13px;color:var(--text-muted);margin-bottom:16px;"><span onclick="showRefListings(\'${ref}\',null)" style="cursor:pointer;text-decoration:underline;text-underline-offset:2px;" title="Click to see all listings">${d.count} listings</span> · Ref ${ref}${dialColor ? ` · <span style="color:var(--text-secondary);">&#9679; ${dialColor}</span>` : ''}</div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;margin-bottom:16px;">
       <div style="background:var(--panel-2);border:1px solid var(--hairline);border-radius:7px;padding:10px 8px;text-align:center;">

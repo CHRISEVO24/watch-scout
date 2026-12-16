@@ -15,7 +15,7 @@ async function scrape() {
 
   while (true) {
     try {
-      const { data } = await axios.get(`${API_BASE}?page=${page}&password=${STORE_PASSWORD}`, { headers: HEADERS, timeout: 30000 });
+      const { data } = await axios.get(`${API_BASE}?page=${page}`, { headers: { ...HEADERS, "X-Store-Password": STORE_PASSWORD }, timeout: 30000 });
       const watches = data.watches || [];
       if (!watches.length) break;
 
